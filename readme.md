@@ -400,6 +400,7 @@ _Storing, modeling and simulating plant data._
 - [Factory I/O](https://factoryio.com/) `Commercial` - Simulated 3D factory with conveyors, sensors and actuators that connects to real or simulated PLCs for training and virtual commissioning.
 - [FMPy](https://github.com/CATIA-Systems/FMPy) - Python library to simulate and validate Functional Mock-up Units exported from Modelica, Simulink and other tools.
 - [IDAES](https://github.com/IDAES/idaes-pse) - Python process systems engineering framework for modeling, simulating and optimizing chemical and energy processes.
+- [IoT Data Simulators](https://github.com/amine-amaach/simulators) - Containerized sensor data simulators written in Go that publish over MQTT, Sparkplug B or OPC UA for testing industrial IoT software.
 - [Modbus TCP Server](https://github.com/cybcon/modbus-server) - Configurable Modbus TCP server in a Docker image for simulating devices and debugging clients.
 - [Modelica Standard Library](https://github.com/modelica/ModelicaStandardLibrary) - Free library of mechanical, electrical, thermal, fluid and control components for building Modelica plant models.
 - [OpenModelica](https://github.com/OpenModelica/OpenModelica) - Modelica modeling and simulation environment for multi-domain physical systems such as machines, drives and process plants.

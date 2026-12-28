@@ -71,3 +71,15 @@ Devzhu1987/siemens-wincc
 triosniolin/ha-priority
 JayaSaiKishanChapparam/altara
 mohammadrezwankhan/datacenter-twin-lab
+leaferjs/leafer-ui
+leaferjs/leafer
+mariojenkins01/siemens-simcenter-nx-nastran
+Codeleafwolf03/siemens-pads
+millerifeanyi65/siemens-simcenter-femap-2024
+Lataagarwal98/siemens-simcenter-star-ccm-plus
+adisari1985/siemens-nx
+scottchukwudi/siemens-simcenter-3d-2024
+Jones-stephanie11/siemens-tia-portal
+kofij91/unity-industrial-collection
+dominikbraun/antitype
+beecue/FastBee

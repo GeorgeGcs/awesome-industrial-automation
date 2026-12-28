@@ -107,6 +107,9 @@ sections:
       - name: EMS Simulate
         url: https://github.com/600888/ems_simulate
         description: Simulator for energy storage and power devices such as PCS, BMS and meters over Modbus, IEC 60870-5-101/104, IEC 61850, DNP3, DL/T 645 and OPC UA.
+      - name: IoT Data Simulators
+        url: https://github.com/amine-amaach/simulators
+        description: Containerized sensor data simulators written in Go that publish over MQTT, Sparkplug B or OPC UA for testing industrial IoT software.
       - name: diagslave
         url: https://www.modbusdriver.com/diagslave.html
         commercial: true
