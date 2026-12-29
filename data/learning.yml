@@ -86,6 +86,9 @@ sections:
       - name: MQTT Essentials
         url: https://www.hivemq.com/mqtt/
         description: HiveMQ tutorial series on MQTT concepts, from publish and subscribe to QoS, retained messages and sessions.
+      - name: Modbus RTU Fieldbus Testing Labs
+        url: https://gitcode.com/HarmonyPandaWorkshop/community/blob/main/blog/modbus-labs.md
+        description: Three hands-on labs for testing FC03 polling plans, serial chunk boundaries, response timing and register values with a simulated meter.
   - title: YouTube Channels
     items:
       - name: RealPars
